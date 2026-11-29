@@ -5,7 +5,7 @@ services:
   - "8080:80"
   volumes: 
   - ./index.html:/usr/share/nginx/html/index.html 
- site-image: 
+ site-image 
   build: .
   ports: 
   - "8081:80" 
