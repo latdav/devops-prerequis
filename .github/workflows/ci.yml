@@ -1,0 +1,14 @@
+name: CI
+on: push 
+jobs: 
+  verifier: 
+    runs-on: ubuntu-latest
+    steps: 
+      - uses: actions/checkout@v4
+      - name: Verifier le script Bash 
+        run: bash -n semaine2-sauvegarde/sauvegarde.sh 
+      - name: Verifier compose.yml 
+        run: docker compose -f semaine4-compose/compose.yaml config
+      - name: Construire l'image 
+        run: docker build -t test semaine4-compose   
+
