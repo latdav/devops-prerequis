@@ -4,7 +4,7 @@ jobs:
   verifier: 
     runs-on: ubuntu-latest
     steps: 
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Verifier le script Bash 
         run: bash -n semaine2-sauvegarde/sauvegarde.sh 
       - name: Verifier compose.yml 
