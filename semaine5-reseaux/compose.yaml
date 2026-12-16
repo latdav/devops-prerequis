@@ -1,0 +1,10 @@
+services:
+  web:
+    image: nginx
+    volumes:
+      - ./site:/usr/share/nginx/html
+  outil:
+    image: busybox
+    command: sleep 3600
+
+
